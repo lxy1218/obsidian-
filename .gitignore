@@ -1,7 +1,19 @@
-# Obsidian 本地工作区状态（含打开的文件、光标位置等，不该同步）
+# 1. 设备特定的界面布局与窗口状态（避免不同设备反复冲突）
 .obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
-.trash/
+.obsidian/app.json
+
+# 2. 系统自动生成的临时隐藏文件
 .DS_Store
 Thumbs.db
+.directory
+
+# 3. Obsidian 回收站目录
+.trash/
+
+# 4. 插件敏感数据（避免意外上传第三方 API 密钥）
+.obsidian/plugins/*/data.json
+
+# 5. 常见日志与缓存
+*.log
+*.tmp
+.cache/
