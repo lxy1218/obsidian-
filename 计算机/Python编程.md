@@ -1,0 +1,30 @@
+## 一、Python 基础
+1.# 数据类型和变量
+	r'等转义字符记录
+2.# 字符串和编码
+	计算字符串使用多少长度使用len()方法
+3.格式化
+(1)字符串格式化:
+(2)format方法:
+```
+print('Hello, {0}, 成绩提升了 {1:.1f}%'.format('小明', 17.125))#{0}代表占据的{0}号位.{1}代表占据的{1}号位置,使用:分割.并且f也是代表几位
+```
+
+(3)### f-string方法
+```
+小明的成绩从去年的72分提升到了今年的85分，请计算小明成绩提升的百分点，并用字符串格式化显示出`'xx.x%'`，只保留小数点后1位：
+last_year_score=72  
+this_year_score=85  
+percent_point = (this_year_score-last_year_score)/last_year_score *100  
+print(f'{percent_point:.1f}%')
+```
+
+4.# 使用list和tuple
+```
+list是一种有序的集合，可以随时添加和删除其中的元素。
+list是一个可变的有序表，所以，可以往list中追加元素到末尾：可以使用append、insert、pop等各自的方法
+```
+5.#使用tuple元祖
+记住一些元祖的使用技巧
+6.#if 和else 等条件语句//
+记住 if else判断语句与 elif/else等等
