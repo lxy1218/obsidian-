@@ -53,15 +53,4 @@ match score:
 （1）调用函数
 （2）定义函数
 	默认参数、可变参数、关键字参数
-```
-	def power(x, n):  
-    return x ** n  
-print(power(3,2))#定义的参数
-```
-```
-def power(x, n=2):  
-    return x ** n  
-print(power(3))#这里n定义了默认参数2 
-
-``` **parameter 接受的永远是字典
- 
+（3）递归函数
