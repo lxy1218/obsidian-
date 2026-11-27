@@ -1,7 +1,7 @@
 {
-  "commitMessage": "auto sync: {{date}}\n",
+  "commitMessage": "auto sync: {{date}}",
   "autoCommitMessage": "vault backup: {{date}}",
-  "commitMessageScript": "auto sync: {{date}}",
+  "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 10,
   "autoPushInterval": 0,
