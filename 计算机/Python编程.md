@@ -63,4 +63,5 @@ def power(x, n=2):
     return x ** n  
 print(power(3))#这里n定义了默认参数2 
 
-```
+``` **parameter 接受的永远是字典
+ 
