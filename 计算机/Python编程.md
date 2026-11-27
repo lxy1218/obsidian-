@@ -27,7 +27,7 @@ list是一个可变的有序表，所以，可以往list中追加元素到末尾
 5.#使用tuple元祖
 记住一些元祖的使用技巧
 6.#if 和else 等条件语句//
-记住 if else判断语句与 elif/else等等 也注意pass 的语句//
+记住 if else判断语句与 elif/else等等 也注意pass 的语句//模式匹配
 ```
 score = 'B'
 
@@ -42,3 +42,6 @@ match score:
         print('score is ???.')
 
 ```
+7.循环
+(1)循环分为for 循环和while 循环
+(2)
