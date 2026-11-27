@@ -44,4 +44,6 @@ match score:
 ```
 7.循环
 (1)循环分为for 循环和while 循环
-(2)
+	注意使用方式与方法
+8.使用dict和set
+	
