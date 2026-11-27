@@ -49,4 +49,4 @@ match score:
 	✅ 不可变对象：int、float、bool、str、tuple、frozenset
 	✅ 可变对象：list、dict、set
 元组 tuple 本身不可变，**但元组里面如果存放可变对象，内部可变对象可以修改**。
-9.
+9.函数:
