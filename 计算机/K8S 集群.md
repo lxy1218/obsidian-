@@ -14,14 +14,23 @@
 	(2)API server 面向APP的入口,通过restful的方式交给etcd 存储
 	(3)scheduler:节点调度
 	(4)controller manager:处理集群中的后台任务
+###### （5）核心概念
+	(1)pod 最小部署单元#一组容器的集合,短暂存在
+	(2)controller确保pod 的数量/有状态/无状态部署应用/
+	(3)service:定义一组Pod 的访问规则
+##### 第二部分 从0搭建K8S集群
+##### (1)平台规划
+1.单Master 集群:一个Master 若干个node 节点
+2.多Master:类似于网络中的Spin Leaf 节点.将Master 和Node 连接起来,中间最好接到负载均衡上
+##### (2)集群方式
+1.K8admin 
+2.二进制方式
+##### (3)集群测试
+1.
 
 
 
 
-
-
-
-第二部分 从0搭建K8S集群
 
 (1)基于客户端工具kubeadm
 (2)基于二进制包的方式
