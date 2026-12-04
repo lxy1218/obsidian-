@@ -38,7 +38,8 @@
 	4.每个host配置一个主机名
 	5.master 节点下添加host
 	6.将桥接的IPV4的流量传递到iptables的链上去
-	7.
+	7.systcl---system#让他们生效
+	8.时间同步:
 ```
 
 
