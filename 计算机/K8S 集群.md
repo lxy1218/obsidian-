@@ -37,7 +37,8 @@
 	3.关闭swap
 	4.每个host配置一个主机名
 	5.master 节点下添加host
-		1. 
+	6.将桥接的IPV4的流量传递到iptables的链上去
+	7.
 ```
 
 
