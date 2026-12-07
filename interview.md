@@ -1,0 +1,24 @@
+## 1.个人信息+实习情况:
+My name is Bruce. I’m 29 years old. I graduated from Inner Mongolia Minzu University, holding a full‑time bachelor’s degree in Computer Science and Technology.**Up to now, I have obtained the CCIE Enterprise Infrastructure certification.**
+During my **==🔴internship==**(/ˈɪntɜːrnʃɪp/) at Weaver OA, I was mainly in charge of server operation and maintenance. I also did backend(后端) development with Java using JSP and Servlet. At that time, we didn’t use any ==🔴mature( /məˈtʃʊr/)== development frameworks.
+## 2.项目经历
+
+
+
+
+1.Build a complete Ansible web‑based O&M platform via containerization. Deploy the Semaphore container with Docker Compose, and pre‑install the Python runtime environment, Ansible, and Netmiko network driver libraries inside the container. use the Semaphore WebUI to manage inventories,  and Playbooks, and execute automation tasks for network devices to realize batch configuration delivery, configuration backup and configuration validation(/ˌvæləˈdeɪʃn/) 验证 across multiple switches. The containerized environment provides isolation to avoid Python and Ansible dependency version conflicts on the host machine. All task‑execution logs are saved on the web interface for audit/ˈɔːdɪt/ purposes.
+
+
+2.Previously we used Cisco ACS as our authentication server. To achieve centralized management and control, we deployed the ISE cluster at the head‑office.
+We deploy Cisco ISE as a two‑node cluster in head‑office data center. F5 LTM works as layer‑4 load balancer for AAA traffic. All branch network devices send TACACS+ and RADIUS requests to F5 VIP. F5 distributes traffic to two ISE nodes and does health check. If one ISE node fails, F5 sends all traffic to the healthy node. F5 only balances traffic and does not handle authentication itself. ISE is our centralized AAA platform. It supports multi‑vendor network devices. It does user authentication, authorization with TACACS+ and RADIUS. We use hierarchical location and user groups to isolate permissions for head‑office, branches and sub‑branches. It also supports source‑IP restriction, password policy and RBAC admin roles. When ISE is unreachable, network devices will fall back to local account login for disaster recovery.
+
+3.I worked on a security network project for a solar‑PV power station in Basra, Iraq. The site is divided into north and south zones. It carries security services including CCTV cameras, ACS access‑control, IDS, radar and intercom systems. We used Cisco C9606‑R as core switches. StackWise‑Virtual was deployed in both zones, combined with VRRP for gateway redundancy to avoid single‑point‑of‑failure. For the 9‑km perimeter, IE3300 and IE9320 industrial switches formed four REP redundant ring networks for fast convergence when outdoor fiber links break. I completed VLAN and IP planning for service isolation, Port‑channel, NTP, SSH and syslog configuration. Ansible was used for batch configuration push and backup. Cisco FTD firewall provided security access‑control between subsystems. I also deployed H3C wireless for office building with local forwarding mode. All network devices were monitored by Zabbix via SNMP. I performed cable acceptance tests with OTDR and Fluke tools. I communicated with overseas owners and integrators in English during site delivery.
+
+
+4.**Project: Overseas SD‑WAN WAN‑Transformation Project** Tech: Cisco SD‑WAN(vManage/vSmart/vBond), VMware VeloCloud, BGP, Overlay‑IPsec, QoS, Ansible
+
+- Deployed Cisco SD‑WAN and VMware VeloCloud SD‑WAN for overseas customer data center with Hub‑Spoke topology. Hub‑Edge is deployed at headquarters while Branch‑Edge gateways are deployed at remote branches.
+- Branch core switches establish local BGP peering with Branch‑Edge to advertise branch internal subnets. IKEv2/IPsec overlay tunnels are built between Hub‑Edge and each Branch‑Edge over underlay network. Inter‑site routes are exchanged via Overlay‑BGP, and remote‑site routes are injected back to local core switches for end‑to‑end reachability.
+- Led multiple cut‑over rehearsals, produced migration plan, risk assessment and roll‑back procedure. Validated tunnel negotiation, overlay‑BGP route convergence and link fail‑over behavior. Monitored SLA metrics including latency, jitter and packet loss. Configured tunnel policy, VPN segmentation and QoS, performed gray‑scale migration between legacy and new WAN links to avoid service outage.
+- Developed Ansible automation scripts for Edge devices to realize bulk configuration push, periodic backup and pre‑change validation, mitigating manual operation risks.
+- Troubleshooted tunnel establishment failures and abnormal routing issues in real‑time during cut‑over; completed cut‑over log, configuration archive and project delivery documents.
