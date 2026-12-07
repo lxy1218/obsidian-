@@ -8,3 +8,5 @@
 3.VNI:目的端口：4789
 4.NVE：类似于CE,VXLAN 的边界
 5.VTEP：就是NVE的一个IP地址.就是
+6.VXLAN 就是vlan 表示 vlan id 
+7.BD:Bridge Domain 桥域
